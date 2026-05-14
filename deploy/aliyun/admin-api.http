@@ -1,0 +1,32 @@
+### Status
+GET http://YOUR_ALIYUN_PUBLIC_IP/api/admin/status
+Authorization: Bearer YOUR_ADMIN_TOKEN
+
+### List items
+GET http://YOUR_ALIYUN_PUBLIC_IP/api/admin/items
+Authorization: Bearer YOUR_ADMIN_TOKEN
+
+### Create item
+POST http://YOUR_ALIYUN_PUBLIC_IP/api/admin/items
+Authorization: Bearer YOUR_ADMIN_TOKEN
+Content-Type: application/json
+
+{
+  "title": "首页横幅",
+  "description": "后台测试数据",
+  "category": "homepage",
+  "status": "draft"
+}
+
+### Update item
+PATCH http://YOUR_ALIYUN_PUBLIC_IP/api/admin/items/ITEM_ID
+Authorization: Bearer YOUR_ADMIN_TOKEN
+Content-Type: application/json
+
+{
+  "status": "published"
+}
+
+### Delete item
+DELETE http://YOUR_ALIYUN_PUBLIC_IP/api/admin/items/ITEM_ID
+Authorization: Bearer YOUR_ADMIN_TOKEN
